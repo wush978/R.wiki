@@ -1,0 +1,1 @@
+<https://gist.github.com/wush978/7d36dbabfb3c0e3a4587> is the script to generate this repository.
